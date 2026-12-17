@@ -262,6 +262,8 @@ If you use the Trajectory Uncertainty Framework (TES/TDS) in SiCell, please also
 
 Bug reports, feature requests, and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
+See the [SiCell.jl roadmap](ROADMAP.md) for current technical directions and potential contribution areas. New contributors are especially welcome to start with documentation, examples, and focused regression tests.
+
 ---
 
 # License

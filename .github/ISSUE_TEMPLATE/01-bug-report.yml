@@ -1,0 +1,59 @@
+name: Bug report
+description: Report a reproducible problem in SiCell.jl
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        Thanks for reporting a problem. Please search existing issues first and avoid attaching private or unpublished biological data. A small synthetic example is usually best.
+  - type: input
+    id: sicell_version
+    attributes:
+      label: SiCell.jl version
+      description: For example, the version shown by `] status SiCell`.
+      placeholder: 0.1.1
+    validations:
+      required: true
+  - type: input
+    id: julia_version
+    attributes:
+      label: Julia version
+      placeholder: 1.10.0
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system and relevant dependency versions.
+      placeholder: OS, Muon.jl version, DataFrames.jl version, etc.
+    validations:
+      required: false
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproducible example
+      description: Include the smallest code/data example that reproduces the problem.
+      render: julia
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and error output
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Relevant logs, screenshots, or links. Do not upload sensitive data.
+    validations:
+      required: false

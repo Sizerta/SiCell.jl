@@ -1,0 +1,43 @@
+name: Research or benchmark proposal
+description: Propose a scientific evaluation, method comparison, or reproducible benchmark
+title: "[Research]: "
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        Research proposals are welcome even when the implementation is not yet clear. Please distinguish a scientific question from a performance claim, and state assumptions and limitations.
+  - type: textarea
+    id: question
+    attributes:
+      label: Scientific or engineering question
+      description: What do you want to understand or evaluate?
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis and assumptions
+      description: What do you expect, and under which conditions?
+    validations:
+      required: false
+  - type: textarea
+    id: design
+    attributes:
+      label: Proposed evaluation design
+      description: Describe datasets, controls, comparators, metrics, and validation strategy.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References and related implementations
+      description: Link papers, software, or established metrics where possible.
+    validations:
+      required: false
+  - type: textarea
+    id: contribution
+    attributes:
+      label: Possible contribution
+      description: Is this a documentation, testing, benchmarking, or methods contribution? Are you interested in working on it?
+    validations:
+      required: false

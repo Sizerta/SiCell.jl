@@ -1,0 +1,36 @@
+name: Feature or workflow request
+description: Suggest an improvement to a SiCell.jl workflow or API
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        Please describe the problem or workflow first. A specific use case helps the community discuss whether and how it belongs in SiCell.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the analysis or user problem current SiCell functionality does not cover.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Possible solution
+      description: Describe the behavior or API you have in mind. Alternatives are welcome.
+    validations:
+      required: false
+  - type: textarea
+    id: scientific_context
+    attributes:
+      label: Scientific context or references
+      description: Link a paper, method, dataset, or related implementation where relevant.
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: What would a useful result look like?
+      description: List concrete examples or acceptance criteria.
+    validations:
+      required: false

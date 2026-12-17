@@ -1,0 +1,25 @@
+name: Documentation or tutorial idea
+description: Suggest a tutorial, example, or documentation improvement
+title: "[Docs]: "
+body:
+  - type: textarea
+    id: audience
+    attributes:
+      label: Who is the documentation for?
+      description: For example, a first-time Julia user, a Scanpy user, or a computational biologist.
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: What is unclear or missing?
+      description: Link the current page or example if possible.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested_content
+    attributes:
+      label: Suggested example or explanation
+      description: Outline the workflow or concept that would help.
+    validations:
+      required: false

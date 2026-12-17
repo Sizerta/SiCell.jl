@@ -26,7 +26,7 @@ These are directions, not promises that every proposal will be implemented. Plea
 
 Please include:
 
-- SiCell.jl version (` ] status SiCell` or `] status SiCell`) and Julia version (`versioninfo()`),
+- SiCell.jl version (`] status SiCell`) and Julia version (`versioninfo()`),
 - a short description of what happened and what you expected,
 - a minimal reproducible example (synthetic data are ideal),
 - the full error message and stack trace, when relevant,
